@@ -1,0 +1,28 @@
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body { margin: 0; color: #333; background: #fff; font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+a { color: #176ca5; text-underline-offset: 3px; }
+a:hover { color: #12466c; }
+a:focus-visible { outline: 2px solid #176ca5; outline-offset: 4px; }
+.masthead { border-bottom: 1px solid #e8e8e8; }
+nav { max-width: 1000px; margin: auto; padding: 18px 24px; display: flex; align-items: baseline; gap: 30px; flex-wrap: wrap; }
+nav a { color: #444; text-decoration: none; }
+nav a:hover, nav a[aria-current] { color: #176ca5; }
+.brand { font-weight: 650; margin-right: auto; }
+main { max-width: 848px; margin: 0 auto; padding: 42px 24px 70px; min-height: 76vh; }
+h1 { font-size: 32px; line-height: 1.25; margin: 0 0 28px; letter-spacing: -.5px; }
+h2 { font-size: 23px; line-height: 1.35; margin: 36px 0 14px; padding-bottom: 8px; border-bottom: 1px solid #e8e8e8; }
+p { margin: 0 0 15px; }
+.profile { margin-bottom: 32px; }
+.profile p { margin: 4px 0; }
+.links { margin-top: 10px !important; }
+.muted { color: #666; }
+ul { padding-left: 23px; }
+li { margin-bottom: 10px; }
+.publications { padding-left: 20px; }
+.publications li { margin-bottom: 26px; padding-left: 2px; }
+.publications p { margin: 5px 0; }
+.paper-title { font-weight: 650; }
+footer { background: #f5f6f7; border-top: 1px solid #e8e8e8; color: #666; font-size: 13px; }
+footer div { max-width: 848px; margin: auto; padding: 22px 24px; }
+@media (max-width: 600px) { nav { gap: 18px; padding: 15px 20px; } .brand { width: 100%; margin-right: 0; } main { padding: 30px 20px 50px; } h1 { font-size: 29px; } }
